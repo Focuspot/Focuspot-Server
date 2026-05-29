@@ -99,4 +99,4 @@ focuspot-server/
 
 ## 🔗 관련 레포지토리
 
-- 프론트엔드: [focuspot-client](https://github.com/wjd15sheep/focuspot-client)
+- 프론트엔드: [focuspot-client](https://github.com/Focuspot/Focuspot-Client)
